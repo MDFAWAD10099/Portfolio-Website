@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MD Fawad Mansur Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background-color: rgb(0, 0, 33);
+        color: white;
+        font-family: "Poppins", sans-serif;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 80px;
+        background-color: rgb(18, 18, 62);
+      }
+      nav ul {
+        display: flex;
+        justify-content: center;
+      }
+      nav ul li {
+        list-style: none;
+        margin: 0 23px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: white;
+      }
+      nav ul li a:hover {
+        color: rgb(153, 153, 226);
+        font-size: 1.01rem;
+      }
+
+      main hr {
+        border: 0;
+        background: #9c97f1;
+        height: 1.2px;
+        margin: 60px 84px;
+      }
+      .left {
+        font-size: 1.5rem;
+      }
+
+      .firstSection{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:80vw;
+    margin:90px auto;
+}
+
+.leftSection{
+    width:50%;
+    font-size:3.2rem;
+    line-height:1.4;
+}
+
+.rightSection{
+    width:40%;
+    display:flex;
+    justify-content:center;
+}
+
+.rightSection img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #4f8cff;
+    box-shadow:0 0 35px rgba(79,140,255,.6);
+}
+
+.buttons{
+    margin-top:40px;
+}
+
+.btn{
+    padding:12px 28px;
+    margin-right:15px;
+    background:#1e2167;
+    color:#fff;
+    border:2px solid white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#4f8cff;
+    transform:translateY(-3px);
+}
+.secondSection h1{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2rem;
+}
+
+.skills-container{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.skill-card{
+    width:220px;
+    min-height:260px;
+    background:#111133;
+    border:2px solid #9c97f1;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #9c97f1;
+}
+
+.skill-card img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+
+.skill-card h3{
+    margin-bottom:15px;
+    color:#ffffff;
+}
+
+.skill-card p{
+    font-size:14px;
+    color:#d0d0d0;
+    line-height:1.6;
+}
+      .footer {
+        background-color: #0e0e1a;
+      }
+      .footer {
+        display: flex;
+        padding: 23px 122px;
+        justify-content: space-evenly;
+      }
+      .footer ul {
+        list-style: none;
+      }
+
+      .footer > div {
+        width: 223px;
+      }
+
+      footer .footer-rights {
+        text-align: center;
+        color: whitesmoke;
+        padding: 12px 0;
+      }
+    
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="left">MD Fawad Mansur Portfolio</div>
+        <div class="right"></div>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/">About Me</a></li>
+          <li><a href="/">Services</a></li>
+          <li><a href="/">Skill</a></li>
+          <li><a href="/">Projects</a></li>
+          <li><a href="/">Contact Me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="firstSection">
+        <div class="leftSection">
+    Hi, My Name is <br>
+    <span class="purple">MD Fawad Mansur</span>
+
+    <div>I am a passionate</div>
+
+    <span id="element"></span>
+
+    <div class="buttons">
+        <button class="btn">Download Resume</button>
+        <button class="btn">Visit GitHub</button>
+    </div>
+</div>
+        <div class="rightSection">
+          <img src="bg.png.jpeg" alt="Profile photo">
+        </div>
+      </section>
+      <hr />
+      <section class="secondSection">
+    <h1>Work Experience</h1>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <img src="HTML Developer.png" alt="">
+            <h3>HTML Developer</h3>
+            <p>
+                I have a strong understanding of HTML and its semantic
+                structure. I create clean, responsive and SEO friendly webpages.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <img src="CSS.png.png" alt="">
+            <h3>CSS Developer</h3>
+            <p>
+                I use modern CSS techniques to build visually appealing and
+                responsive designs with Flexbox, Grid and Animations.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <img src="JS.png" alt="">
+            <h3>JavaScript Developer</h3>
+            <p>
+                I use JavaScript to create interactive websites using DOM
+                manipulation, events and validations.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <img src="linkedin.png" alt="">
+            <h3>LinkedIn</h3>
+            <p>
+                I am a Computer Science student passionate about Web
+                Development and building real-world projects.
+            </p>
+        </div>
+
+    </div>
+</section>
+    </main>
+
+    <footer>
+      <div class="footer">
+        <div class="footer-first">
+          <h3>MD Fawad Portfolio</h3>
+        </div>
+        <div class="footer-second">
+          <ul>
+            <li>Home</li>
+            <li>About Me</li>
+            <li>Services</li>
+            <li>Skill</li>
+            <li>Projects</li>
+            <li>Contact Me</li>
+          </ul>
+        </div>
+        <div class="footer-third">
+          <ul>
+            <li>Follow Me</li>
+            <li>TWwiter</li>
+            <li>Instagram</li>
+            <li>GitHub</li>
+            <li>LinkedIn</li>
+          </ul>
+        </div>
+        <div class="footer-fourth">
+          <ul>
+            <li>Contact Us</li>
+            <li>fawadmansur7@gmail.com</li>
+            <li>+91 7868591701</li>
+            <li>+91 2901716876</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-rights">
+        www.mdfawadportfolio.com | All Right Reserved
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Web Developer", "Video Editor"],
+        typeSpeed: 50,
+      });
+    </script>
+  </body>
+ <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+<script>
+var typed = new Typed("#element", {
+    strings: [
+        "Web Developer",
+        "Frontend Developer",
+        "Video Editor"
+    ],
+    typeSpeed: 60,
+    backSpeed: 40,
+    loop: true
+});
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
+</html>
